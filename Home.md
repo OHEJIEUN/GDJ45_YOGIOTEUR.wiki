@@ -1,4 +1,4 @@
-# 🏨호텔예약프로젝트_(YOGIOTEUR)🌴
+# 🌴호텔예약프로젝트_(YOGIOTEUR)
 
 <div align="left">
       <img src="https://img.shields.io/badge/11.0.10-444a4a?style=plastic&label=Java&labelColor=4169E1"/>
